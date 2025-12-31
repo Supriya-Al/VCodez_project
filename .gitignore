@@ -1,0 +1,93 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Compiled class files
+*.class
+bin/
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+*.launch
+*.pydevproject
+.cproject
+.factorypath
+.buildpath
+target/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.swp
+*~
+
+# Database (if you have local test databases)
+*.db
+*.sqlite
+*.sqlite3
+
+# Application specific
+*.war
+*.ear
+*.jar
+!**/src/main/**/*.jar
+
+# Keep these (don't ignore)
+!pom.xml
+!README.md
+!database/schema.sql
+
